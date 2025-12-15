@@ -11,6 +11,9 @@ export const Route = createFileRoute("/_auth")({
 });
 
 function RouteComponent() {
+  const context = Route.useRouteContext();
+  // Console log the isAuthenticated
+  console.log("isAuthenticated", context.isAuthenticated);
   return (
     <div className="grid min-h-svh lg:grid-cols-2">
       <div className="flex flex-col gap-4 p-6 md:p-10">
